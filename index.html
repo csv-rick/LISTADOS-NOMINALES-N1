@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unión de listados nominales N1</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="contenedor">
+    <header class="encabezado">
+      <h1>Unión de listados nominales — Formato N1</h1>
+    </header>
+
+    <section class="seccion">
+      <h2>1. Subir los listados nominales correspondientes</h2>
+      <label id="zona" class="zona" for="entrada">
+        <span>Arrastre aquí los listados o haga clic para seleccionarlos</span>
+        <span class="nota">Máx 4 archivos .csv</span>
+      </label>
+      <input id="entrada" type="file" accept=".csv,text/csv" multiple hidden>
+
+      <table class="tabla">
+        <thead>
+          <tr>
+            <th class="col-num">#</th>
+            <th>Archivo</th>
+            <th class="col-der">Tamaño</th>
+            <th class="col-der">Total de registros</th>
+            <th class="col-acc">Orden</th>
+          </tr>
+        </thead>
+        <tbody id="lista">
+          <tr class="vacio"><td colspan="5">No hay archivos seleccionados.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="seccion">
+      <h2>2. Unir y descargar</h2>
+      <div class="acciones">
+        <button id="unir" type="button" disabled>Unir listados</button>
+        <button id="limpiar" type="button" disabled>Limpiar</button>
+        <a id="descargar" class="boton" hidden>Descargar CSV</a>
+      </div>
+      <div id="mensaje" class="mensaje" hidden></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

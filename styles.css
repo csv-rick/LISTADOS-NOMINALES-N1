@@ -1,0 +1,190 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  border-radius: 0;
+}
+
+html,
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #000000;
+  font-family: Arial, "Segoe UI", Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.contenedor {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 24px 48px;
+}
+
+.encabezado {
+  border-bottom: 2px solid #000000;
+  padding-bottom: 16px;
+  margin-bottom: 24px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+h2 {
+  margin: 0 0 12px;
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+p {
+  margin: 0;
+}
+
+.seccion {
+  margin-bottom: 32px;
+}
+
+.zona {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 120px;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px dashed #000000;
+  cursor: pointer;
+  text-align: center;
+}
+
+.zona.activa {
+  border-style: solid;
+  border-width: 2px;
+}
+
+.zona.bloqueada {
+  cursor: not-allowed;
+  color: #808080;
+  border-color: #808080;
+}
+
+.nota {
+  font-size: 12px;
+  color: #555555;
+}
+
+.tabla {
+  width: 100%;
+  margin-top: 16px;
+  border-collapse: collapse;
+  background: #ffffff;
+}
+
+.tabla th,
+.tabla td {
+  border: 1px solid #000000;
+  padding: 6px 8px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.tabla th {
+  font-weight: bold;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.tabla td {
+  word-break: break-word;
+}
+
+.col-num {
+  width: 40px;
+}
+
+.col-der,
+.tabla td.col-der {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.col-acc {
+  width: 190px;
+}
+
+.tabla tr.vacio td {
+  text-align: center;
+  color: #555555;
+}
+
+.tabla tfoot td {
+  font-weight: bold;
+}
+
+button,
+.boton {
+  display: inline-block;
+  padding: 8px 18px;
+  background: #ffffff;
+  color: #000000;
+  border: 1px solid #000000;
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.tabla button {
+  padding: 2px 8px;
+  font-size: 12px;
+  margin-right: 4px;
+}
+
+button:hover:not(:disabled),
+.boton:hover {
+  text-decoration: underline;
+}
+
+button:focus-visible,
+.boton:focus-visible,
+.zona:focus-within {
+  outline: 2px solid #000000;
+  outline-offset: 2px;
+}
+
+button:disabled {
+  color: #9a9a9a;
+  border-color: #9a9a9a;
+  cursor: not-allowed;
+}
+
+.acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.boton {
+  font-weight: bold;
+  border-width: 2px;
+}
+
+.mensaje {
+  margin-top: 16px;
+  padding: 12px 16px;
+  border: 1px solid #000000;
+  background: #ffffff;
+  white-space: pre-line;
+}
+
+.mensaje.error {
+  border-width: 2px;
+  font-weight: bold;
+}
